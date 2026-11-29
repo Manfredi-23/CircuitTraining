@@ -19,6 +19,9 @@ How this file works:
 - **8. Design skills**: the research behind the visual redesign.
 - **9. Long sessions and the power-volume balance**: the evidence and the
   rules behind the dial.
+- **10. Climber-specific exercises**: core, slab and smearing, hooks, legs
+  on the wall, power at length; what v1 has and what is new.
+- **11. Likes and dislikes**: the preference feature.
 
 ---
 
@@ -73,6 +76,25 @@ download them if needed. Findings: section 8.
 
 Answered with a literature review. Findings and rules: section 9.
 
+### I5 — 29 November 2026: climber-specific exercises, and liking them
+
+What the athlete said, in short:
+
+- **Prefer climbing-oriented exercises over generic gym ones**, everywhere
+  in the library. Abs as an example: something that prepares for climbing
+  better than sit-ups.
+- **Weakest spots: slab** (smearing, moving from foot to foot) **and
+  technique.** "I really need to learn to use my legs much more." Exercises
+  at the gym that train the legs in climbing situations, even marginally.
+- **Liked the heel-hook bridge.** Something for toe hooks and smearing too.
+- **Power when already stretched**: "super important".
+- **A new feature**: after an exercise, say whether I like it or not, so the
+  app learns my preferred exercises and where I feel comfortable.
+- Ask as many questions as possible.
+
+Answered with a literature and coaching review and a check of the v1
+library: section 10 (exercises) and section 11 (preferences).
+
 ---
 
 ## 2. Decisions
@@ -93,6 +115,9 @@ Answered with a literature review. Findings and rules: section 9.
 | D12 | A few vetted design skills, not a pile: Impeccable, Emil Kowalski's skills, an Apple HIG reviewer. The current design is captured in a DESIGN.md first, so no skill can overwrite the brand (section 8). | PROPOSED | I3 |
 | D13 | Sessions up to **120 minutes**. Every session is built in blocks: WARM-UP, QUALITY, VOLUME, EASY, COOL-DOWN. | AGREED (length) / PROPOSED (blocks) | I4 |
 | D14 | A **VOLUME / POWER dial** moves minutes between the QUALITY and VOLUME blocks, inside caps set by the evidence (section 9). Time left over goes to EASY work, never to more heavy sets. | PROPOSED | I4 |
+| D15 | **Climber-specific first**: when two exercises can fill a slot, the builder picks the one with a climbing transfer (a move it serves); a generic one only as a fallback or by choice. | AGREED (preference) / PROPOSED (rule) | I5 |
+| D16 | **Wall drills are exercises like any other**: slab, smears, hooks and body tension on the climbing wall, with their own place tag (WALL). They go in climbing sessions, or in gym sessions where the wall is free. | PROPOSED | I5 |
+| D17 | **Likes and dislikes** are recorded per exercise, with an optional reason. The builder, the swap list and an insight read them. Safety, and a weakness the athlete asked to fix, can still put a disliked exercise forward, with the reason shown (section 11). | AGREED (feature) / PROPOSED (rules) | I5 |
 
 ---
 
@@ -351,6 +376,60 @@ Answer by ID. Short is fine.
 - **V32** How many 2-hour sessions a week do you expect? It decides how the
   weekly load check treats them.
 
+**Climber-specific exercises (I5)**
+
+- **V33** Kit at the gym: is there a slab wall, a steep board (Kilter,
+  Tension, Moon) or a spray wall, parallettes, an ab wheel, a Swiss ball,
+  sliders, a slackline? Which gym (Fluela, Oerlikon, Minimum)?
+- **V34** The core block: should it lean on hanging and compression work
+  (front lever, toes-to-bar, windshield wipers, pike lifts), with a floor
+  version whenever grip is off? Can you hang from the bar today, or only
+  from ab straps?
+- **V35** Russian twists stay (you love them). Which other core exercises
+  do you already like?
+- **V36** In the v46 review, Silent Feet and Foothold Balance were always
+  skipped, yet slab is now your weakest spot. Why were they skipped: wall
+  drills in the middle of a gym session, a crowded wall, boring, or no
+  visible point? This decides where technique drills belong.
+- **V37** Where should technique drills live: the first 15 minutes of a
+  climbing session (fresh, on the wall), the gym sessions, or both?
+- **V38** On slab, what goes wrong? Not trusting the smear, weight on the
+  hands, hips away from the wall, not seeing where to put the feet, fear of
+  slipping, rushing? Pick the top two.
+- **V39** Can you film yourself on slab now and then? A "film this one"
+  prompt helps you see hips and heels.
+- **V40** The heel-hook bridge: what did you like about it? The position,
+  the burn, that it felt like climbing? It helps find more like it.
+- **V41** Toe hooks: do they slip off (strength), or do you not think of
+  using them (technique)?
+- **V42** Any history with knees, hamstrings or ankles? Heel hooks are a
+  known cause of hamstring and outer-knee ligament (LCL) injuries.
+- **V43** Power when stretched: where do you feel it most? Standing up from
+  a high step, a wide stem or bridge, a long reach from straight arms, drop
+  knees, or deep lock-offs?
+- **V44** Explosive work at long muscle lengths is demanding on joints. OK
+  for knees and ankles today? (The finger rule still holds for anything
+  that grips.)
+
+**Likes and dislikes (I5)**
+
+- **V45** The scale: two taps (LIKE / DISLIKE, nothing means neutral) or 1-5?
+  Draft: two taps.
+- **V46** When to ask: any time on the card, after the last set, or on the
+  complete screen for every exercise? Draft: a small LIKE / DISLIKE on the
+  card any time, and the complete screen lists the ones not rated yet, the
+  first few times only.
+- **V47** A disliked exercise: never again, less often, or still suggested
+  when it is the main fix for a weakness (with the reason shown)? Draft:
+  never picked by itself after a dislike with HURTS; less often otherwise;
+  a weakness fix can still be offered, labelled.
+- **V48** Dislike reasons as chips: HURTS, AWKWARD (form unclear), BORING,
+  KIT BUSY OR MISSING, TOO EASY, TOO HARD. Any to add or remove?
+- **V49** Should the 11 exercises the v46 review took out carry over as
+  dislikes, with the reasons you gave then?
+- **V50** Show "what you like" in LOG: the areas, kit and kinds of
+  exercise you rate best and worst?
+
 ---
 
 ## 6. Plan of work
@@ -360,7 +439,7 @@ Planning first. Building starts only once P1-P4 are agreed.
 | Step | Output | Status |
 |---|---|---|
 | **P0** | R1 comments back; answers to V01-V22; section 2 filled in | WAITING ON THE ATHLETE |
-| **P1** | **The exercise sheet**: every exercise with areas, pattern, role, joint loads, kit and flags, as a table to correct (`docs/v2/`) | NEXT, once V01, V11, V12 and V14 are answered |
+| **P1** | **The exercise sheet**: every exercise with areas, pattern, role, joint loads, kit, flags, the climbing move it serves and its place (GYM, HOME, WALL), as a table to correct (`docs/v2/`). It includes section 10's NEW and VARIANT exercises | NEXT, once V01, V11, V12, V14 and V33 are answered |
 | **P2** | **Builder rules** written out, with four worked examples: the gym legs day, the same with a sore elbow, home 30 minutes, after climbing | After P1 |
 | **P2b** | **Design tools and brand anchor**: install the agreed skills (V24, V25); capture today's visual system in `DESIGN.md`; a scored critique of every v1 screen at phone size | After V23-V25; can run beside P1-P2 |
 | **P3** | **Screen flows** and the R2 sketches: TODAY, how I feel, mix, time, list, run, log | After P2 and P2b |
@@ -555,3 +634,212 @@ How the rest of the plan connects:
 - Periodization meta-analysis 2022, *Sports Med*: https://pubmed.ncbi.nlm.nih.gov/35044672/
 - Hangboard training in advanced climbers, randomised trial, 2021: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8241953/
 - Stien et al. 2023, climbing and resistance training meta-analysis: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9806751/
+
+---
+
+## 10. Climber-specific exercises (research, 29 November 2026)
+
+### What the evidence can and cannot say
+
+- **Climbing-specific core training works.** In 19 advanced and elite
+  climbers, ten weeks of isometric or of dynamic core training (on top of
+  normal climbing) improved the climbing-specific core tests (body lock-off,
+  body lift), and neither was better (Saeterbakken 2018). The sample is
+  small. MODERATE-WEAK.
+- **No study compares climbing-style core work with crunches.** Preferring
+  it rests on specificity: train the positions and directions the wall
+  asks for. PRACTICE.
+- **Legs.** Trainable factors including leg power explained about 59% of
+  climbing ability (Mermier 1997, as cited in a 2023 review). In
+  competition climbers, leg power predicted men's bouldering and lead,
+  and hip flexibility women's bouldering. The foot-loading test tracks
+  grade (Draper 2009, v42). No randomised trial has tested leg training on
+  climbing performance. Association MODERATE; cause untested.
+- **Power when stretched.** Strength trained at a joint angle stays near
+  that angle. Training at long muscle lengths transfers more to dynamic
+  performance, and builds more muscle than the same volume at short
+  lengths. Explosive intent builds rapid force (Oranchuk 2019, systematic
+  review). Training at long lengths builds at least as much muscle as full
+  range (Wolf meta-analysis, few studies). MODERATE.
+- **Range of motion.** Full-range strength training improves range of
+  motion about as well as stretching (Afonso 2021 meta-analysis, through
+  secondary sources; a 2024 trial on the hips agrees). Elite climbers have
+  more hip mobility than intermediates (cross-sectional, 59 climbers).
+  MODERATE-WEAK.
+- **Technique.** Practice on varied routes and holds helps climbers find
+  more adaptive movement and transfer it (Seifert, Orth, Davids; small
+  studies). The slab drills themselves (no hands, smear only, silent feet,
+  downclimbing) are coaching consensus. PRACTICE.
+- **Hooks.** Heel hooks are driven by the hamstrings with the hip flexed and
+  the knee bent; toe hooks by the shin (tibialis) and the trunk (coaching
+  sources). Programmes with the Nordic curl roughly halved hamstring
+  injuries in other sports (van Dyk 2019, 15 studies, risk ratio 0.49).
+  PRACTICE (hooks); MODERATE-STRONG (Nordic, other sports).
+- **Ankles on slab.** More dorsiflexion lets the heel drop and puts more
+  rubber on the wall (coaching). Calf (soleus) stretching improved ankle
+  mobility in footballers. No climbing trial. PRACTICE.
+
+### The catalogue, by need
+
+Status: **HAVE** (in the v1 library, same id), **VARIANT** (a new rung or
+version of a v1 exercise), **NEW**. Place: GYM, HOME, WALL (the climbing
+wall). Grip: whether it loads the fingers, which matters while the finger
+heals.
+
+#### Core that climbs (instead of sit-ups)
+
+| Exercise | What it trains on the wall | Status | Place | Grip |
+|---|---|---|---|---|
+| Front Lever Progression | body tension on steep ground, feet staying on | HAVE `cave-front-lever` | GYM | yes |
+| Hanging Leg Raise, then toes-to-bar | lifting the feet to high holds, compression | HAVE `home-leg-raise`; toes-to-bar as a training rung is VARIANT (a test only today) | GYM | yes |
+| Weighted Hanging Knee Raise | the same, loaded | HAVE | GYM | yes (ab straps) |
+| Hanging Oblique Knee Raise | feet to the side, flagging | HAVE | GYM | yes |
+| Windshield Wipers (lying, then hanging) | controlling the hips sideways, barn doors | NEW | GYM, HOME | lying no, hanging yes |
+| Seated Pike Lift-Offs | compression: the legs up to the hands, knees straight | NEW | HOME, GYM | no |
+| L-Sit (floor or parallettes), from tuck to full | compression and hip flexors at length | NEW | GYM | light (hands flat) |
+| Ab Wheel or Ring Rollout | anti-extension: hips in on steep walls | NEW | GYM | light |
+| Copenhagen Plank | adductors: squeezing, stemming, compression | HAVE | GYM | no |
+| Hollow Body Hold, Dead Bug, Band Pallof Press | the base: anti-extension, anti-rotation | HAVE | both | no |
+| Russian Twist | rotation (kept: the athlete likes it) | HAVE | both | no |
+| On the wall: Cut-Loose and Reset (feet off, back on without a swing) | body tension, putting the feet back | NEW | WALL | yes |
+| On the wall: Foot-On Hold (straight arms, one foot on a far or poor hold, 5-10 s) | keeping a foot on at full stretch | NEW | WALL | yes |
+
+#### Slab, smearing and moving foot to foot
+
+| Exercise | Why | Status | Place | Grip |
+|---|---|---|---|---|
+| No-Hands Slab | weight on the feet, balance | HAVE `heal-no-hands-slab` | WALL | no |
+| Silent Feet | precise, committed placement | HAVE | WALL | light |
+| Inside, Outside, Tip, Smear | foot positions | HAVE | WALL | light |
+| Smear-Only Traverse (no footholds, only the wall) | trusting a smear, heel down, full weight | NEW | WALL | light |
+| Smear Up the Blank Wall (big handholds, feet only on the wall) | the same, going up | NEW | WALL | light |
+| Smear-to-Edge Transfers (an edge to a smear and back) | moving foot to foot without hesitating | NEW | WALL | light |
+| Downclimb Every Problem | weight on the feet, no kicking for holds | NEW (a rule for climbing sessions) | WALL | yes |
+| One-Hand Slab (the other hand behind the back) | balance over the feet | VARIANT of No-Hands Slab | WALL | light |
+| Hover Before Placing (2 s over the hold), watch it land | precision | HAVE as an ON THE WALL cue; NEW as a drill | WALL | yes |
+| Step-Down to a Mark, Shift Lift Place, Precision Toe Taps | precision off the wall | HAVE | HOME | no |
+| Single-Leg Balance (eyes closed, soft surface), Star Reach | balance over one foot | HAVE | both | no |
+| Knee-to-Wall Ankle Rock | dorsiflexion: the heel drops on a smear | HAVE | HOME | no |
+| Bent-Knee Calf Raise, slow | the soleus, the calf that holds a smear | NEW | both | no |
+| Slow Eccentric Heel Drops off a step | dorsiflexion range under load | NEW | both | no |
+
+#### Hooks
+
+| Exercise | Why | Status | Place | Grip |
+|---|---|---|---|---|
+| Heel-Hook Bridge Hold | hamstrings, knee bent, hip flexed (the athlete liked it) | HAVE `feet-heel-hook-bridge` | HOME | no |
+| Single-Leg Heel-Hook Bridge on a box, pulses | the same, harder | VARIANT | GYM | no |
+| Slider Hamstring Curl; Swiss Ball Curl | hamstrings pulling the heel in | HAVE (slider); VARIANT (ball) | both | no |
+| Nordic Hamstring Curl | eccentric hamstring strength: the injury guard | HAVE `heal-nordic-curl` | GYM | no |
+| Standing Band Hamstring Curl (upright, never face down) | hamstrings at heel-hook knee angles | NEW | both | no |
+| Tibialis Wall Raise | the shin that pulls a toe hook | HAVE | HOME | no |
+| Seated Band Dorsiflexion Pull | the same, loaded | NEW | both | no |
+| Toe-Hook Sit-Back | a toe hook plus the trunk | HAVE | GYM (radiator) | no |
+| On the wall: Heel-Hook Hang (heel on, release one hand, pull with the heel) | heel hooks under body weight | NEW | WALL | yes |
+| On the wall: Toe-Hook Hold (toe hook a jug or volume, feet off, hold) | toe hooks under body weight | NEW | WALL | yes |
+
+#### Legs that climb, and power at length
+
+| Exercise | Why | Status | Place | Grip |
+|---|---|---|---|---|
+| Deep Lunge Drive + Stick | power out of a deep stretch, then balance | HAVE | both | no |
+| Wall High-Step + Load; High-Foot Drive + Stick; High-Step Rock-Over Drive | standing up from a high foot | HAVE | both | no |
+| Box Pistol, then a full pistol | the high step on one leg | HAVE | GYM | no |
+| Box Step-Up; Controlled Step-Up + Slow Lower | stepping onto a hold | HAVE | GYM | no |
+| Goblet Cossack Squat; Cossack Shift | wide stems, drop knees, side to side | HAVE | both | no |
+| Deficit Reverse Lunge (front foot on a plate) | hip and knee at long length | NEW | GYM | no |
+| High-Step Overcoming Isometric (foot on a high box, hips deep, push into it as hard as possible for 3-5 s) | maximal force at the stretched high-step angle | NEW | GYM | no |
+| Single-Leg RDL with a 2 s pause at the bottom | hamstrings at length | VARIANT of `legs-sl-rdl` | GYM | dumbbell |
+| Hip Airplane; Hip CARs; 90/90 Lift-Off; Seated Lift-Over | hip rotation at end range: drop knees, flagging | HAVE | HOME | no |
+| Floor Pullover — Power from the Stretch | the shoulder driving out of full stretch | HAVE | GYM | dumbbell |
+| Explosive Pull-Ups from a dead hang | pulling power from straight arms | HAVE | GYM | yes |
+| On the wall: Long Deadpoint from Feet-On (from full extension, hit a far hold) | power at full reach | NEW | WALL | yes |
+
+Counts: 20 NEW (one of them, Hover Before Placing, is already a cue on ON
+THE WALL), 5 VARIANT. The rest is already in v1, much of it unused by the
+current sessions.
+
+### Rules for the builder (draft)
+
+- **Prefer transfer (D15).** Each slot looks first at exercises with a
+  climbing move (v1's `transfer.ts` already maps moves to exercises), then
+  at generic ones.
+- **A named weakness counts double.** Slab and technique (I5): one short
+  FEET or TECHNIQUE drill goes in every session where the place allows it,
+  even when the sliders do not ask for it. One item, never more.
+- **WALL drills (D16)** go first, while fresh, in a climbing session (skill
+  while fresh; R1 in section 9), or in a gym session only when the wall is
+  free (asked when the list is built).
+- **Grip decides while the finger heals.** Each core exercise has a floor
+  stand-in: lying windshield wipers, pike lift-offs, hollow body.
+- **Power at length follows section 9.** It sits in the QUALITY block:
+  fresh, few sets, explosive intent, stopped at the first slow rep.
+
+---
+
+## 11. Likes and dislikes (I5)
+
+### Why
+
+People enjoy the same resistance exercise more when they chose it than when
+it was prescribed (a 2025 study of identical sessions), and feel more
+autonomous when they pick the reps. Whether that keeps them training longer
+is plausible but not yet shown. The v46 review made the point by hand:
+eleven exercises were skipped for weeks, each for a different reason (form
+never learned, face-down positions after the D12 fracture, walking round
+the gym, awkward).
+
+### How it works (draft)
+
+- **On the card**, at any time: LIKE or DISLIKE. Nothing means neutral. A
+  second tap undoes it.
+- **A reason on DISLIKE**, optional, one tap: HURTS, AWKWARD (form unclear),
+  BORING, KIT BUSY OR MISSING, TOO EASY, TOO HARD (V48).
+
+| Reason | What the app does |
+|---|---|
+| HURTS | Never picked by itself again; the joints it loads are noted. Found only through SEARCH. |
+| AWKWARD | The form guide opens and an easier rung comes next time. After a second AWKWARD, picked less often. |
+| BORING | Picked less often; its slot rotates to the other options sooner. |
+| KIT BUSY OR MISSING | Not a dislike of the exercise: OTHER KIT is offered first next time. |
+| TOO EASY / TOO HARD | Not a dislike: the rung moves one step. |
+| (no reason) | Picked less often. |
+
+- **The builder** weights liked exercises up and disliked ones down within
+  each slot. **The swap list** shows liked ones first.
+- **Overrides, always with the reason shown.** Safety wins (pain, sore
+  joints, the healing finger). A weakness the athlete asked to fix (slab,
+  I5) can still put a disliked drill forward, labelled: "You marked this
+  BORING. It is the main slab drill; swap it if you have another."
+- **WHAT YOU LIKE** in LOG (V50): the areas, kit, places and kinds of
+  exercise rated best and worst. For example: "You like hanging core and
+  floor feet drills. You skip wall drills in gym sessions."
+- **Data**: `exercisePrefs` by exercise id, `{ vote, reasons, date }`,
+  persisted and in backups. The v46 not-picked list can migrate as dislikes
+  with their reasons (V49).
+
+### Sources (sections 10 and 11)
+
+- Saeterbakken et al. 2018, core training in climbers, *PLOS ONE*: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6179192/
+- Effects of climbing on core strength and mobility in adults (2012): https://pubmed.ncbi.nlm.nih.gov/22422306
+- Determinants of climbing performance, review with the lower-body data: https://pmc.ncbi.nlm.nih.gov/articles/PMC10203485/
+- Lower-limb strength and flexibility in recreational climbers (2025): https://www.mdpi.com/2076-3417/15/16/8797
+- Oranchuk et al. 2019, isometric training and muscle length: https://pubmed.ncbi.nlm.nih.gov/30580468/
+- Muscle length and range of motion, meta-analysis (Stronger by Science): https://www.strongerbyscience.com/rom
+- Lengthened partials vs full range in trained people (2025): https://peerj.com/articles/18904
+- Resistance training vs static stretching, randomised trial (2024): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11212372/
+- Flexibility and mobility in climbers and non-climbers: https://www.researchgate.net/publication/375004927_Flexibility_and_mobility_parameters_in_climbers_and_non-climbers
+- Seifert, Orth, Davids, variability and learning in climbing: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01819/xml/nlm
+- Constant vs variable practice in climbing (2023): https://link.springer.com/article/10.1007/s00426-023-01817-9
+- van Dyk et al. 2019, the Nordic hamstring exercise and injuries, *BJSM*: https://bjsm.bmj.com/content/53/21/1362.info
+- Hörst, heel-hook and toe-hook technique: https://trainingforclimbing.com/develop-fantastic-footwork-with-heel-hook-and-toe-hook-technique/
+- Better toe and heel hooks: https://bouldermovement.substack.com/p/better-toe-and-heel-hooks-the-small
+- Gresham, toe-hooking and clamping (UKC): https://www.ukclimbing.com/articles/skills/series/neil_gresham_technique_and_training/toe-hooking_and_clamping-11552
+- Slab drills: https://climbinghouse.com/slab-technique-drills-guide/ and https://sendedition.com/17-footwork-drills-for-climbing/
+- Ankle flexibility for footwork (Lattice): https://latticetraining.com/workout/fade8872-f99f-4f08-9f61-e814692affad/ankle-flexibility
+- Cut-loose and body tension drills: https://powercompanyclimbing.squarespace.com/blog/2018/9/13/progressing-core-workouts-part-5-climbing-exercises?format=amp
+- Climbing-specific body tension: https://theclimbingdoctor.com/climbing-specific-body-tension-2/
+- Pike strength and compression (Lattice): https://latticetraining.com/?p=160912
+- The pistol squat and the high step: https://blog.movementgyms.com/climb-stronger-with-this-pistol-squat-progression
+- Self-selected vs prescribed resistance exercise, enjoyment (2025): https://pubmed.ncbi.nlm.nih.gov/40505704/
+- Self-selected repetitions and autonomy: https://pmc.ncbi.nlm.nih.gov/articles/PMC7417112/

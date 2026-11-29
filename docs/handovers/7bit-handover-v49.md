@@ -30,6 +30,14 @@ Planning only. **No app code changed.**
 4. **28 November.** The athlete wants sessions of up to 2 hours, and a
    control for the balance between volume and power, backed by evidence
    rather than guesswork. Done. The literature review is in plan section 9.
+5. **29 November.** The athlete asked for:
+   - climber-specific exercises in place of generic gym ones: core that
+     climbs, slab and smearing, heel and toe hooks, legs on the wall, power
+     when stretched
+   - a like / dislike feature
+   - as many questions as possible
+
+   Done. Plan sections 10 and 11.
 
 ## 2. What changed
 
@@ -67,6 +75,23 @@ Planning only. **No app code changed.**
     meta-analyses on general resistance training, not climbers. The
     per-session volume ceilings come from a preprint, and finger-training
     order is coaching consensus only.
+- **Plan, fourth update (I5)**:
+  - input I5
+  - decisions D15 (climber-specific first), D16 (WALL drills as exercises)
+    and D17 (likes and dislikes)
+  - questions V33-V50
+  - **section 10**: what the evidence can and cannot say about climbing
+    core, legs, power at length, range, technique, hooks and ankles, each
+    graded. The catalogue in four tables (core, slab, hooks, legs and power
+    at length) marks each entry HAVE, VARIANT or NEW against the v1
+    library (20 NEW, 5 VARIANT), with place and grip. Builder rules
+    follow.
+  - **section 11**: the like / dislike feature. Reasons (HURTS, AWKWARD,
+    BORING, KIT, TOO EASY, TOO HARD) each change something different;
+    overrides for safety and named weaknesses; a WHAT YOU LIKE insight;
+    the data shape.
+  - P1 (the exercise sheet) now includes the climbing move, the place and
+    section 10's new exercises.
 - `CLAUDE.md`: the Handoff Documents list points here.
 
 One correction from the review: CLAUDE.md is **1,483 lines**, not the
@@ -86,8 +111,11 @@ Branch `claude/fervent-pascal-41gtrv`. Docs only.
   green.
 - Second change (I3, design skills): PR #68, merged as `bdac06f`, both
   checks green.
-- Third change (I4, long sessions): the same branch, restarted from
-  `bdac06f`. Its PR state is in the session's last message.
+- Third change (I4, long sessions): PR #69, merged as `da7e36a`, both
+  checks green.
+- Fourth change (I5, climber-specific exercises and preferences): the same
+  branch, restarted from `da7e36a`. Its PR state is in the session's last
+  message.
 
 ## 5. Open items
 
@@ -104,6 +132,11 @@ Branch `claude/fervent-pascal-41gtrv`. Docs only.
   session, a dial suggested from the week, what fills the EASY block, a
   fuel reminder, how many long sessions a week. R12 and the minute splits
   are derived rules, to be tested on the logs.
+- **Climber-specific exercises and preferences**: V33-V50. Gym kit (slab
+  wall, board, parallettes), why the wall drills were skipped in v46, where
+  technique drills live, what goes wrong on slab, hooks, knee and
+  hamstring history, where power at length is missing, and how likes and
+  dislikes work. Nothing is built.
 - **No real data yet**: R1 Q01 asks for a backup export. The suggestion
   design (plan 3.5) depends on what the real logs look like.
 - Carried from v48: the lift-over is a read of two frames; the WAKE UP note
